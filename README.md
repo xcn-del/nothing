@@ -19,6 +19,7 @@ Below are the character face assets available in this repository, which can be u
 | ![Laughing with Tears](assets/Higgsfieldface-01.png) | **Higgsfieldface-01**: A vibrant laughing face with "tears of joy" and squinted eyes, perfect for highly expressive and comedic content. |
 | ![Laughing Squint](assets/Higgsfieldface-03.png) | **Higgsfieldface-03**: A cheerful laughing face with squinted eyes, ideal for conveying genuine happiness and laughter. |
 | ![Happy Open Eyes](assets/Higgsfieldface-04.png) | **Higgsfieldface-04**: A happy, surprised face with large open eyes and a wide grin, suitable for energetic and enthusiastic character moments. |
+| ![Pink Flowers](assets/flowers.jpg) | **Pink Flowers**: A vibrant field of pink flowers, suitable for environmental background generation and cinematic landscape reference. |
 
 ## Features
 
