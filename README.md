@@ -17,8 +17,10 @@ Below are the character face assets available in this repository, which can be u
 | Asset | Description |
 | :---: | --- |
 | ![Laughing with Tears](assets/Higgsfieldface-01.png) | **Higgsfieldface-01**: A vibrant laughing face with "tears of joy" and squinted eyes, perfect for highly expressive and comedic content. |
+| ![Laughing Beaming](assets/Higgsfieldface-02.png) | **Higgsfieldface-02**: A beaming laughing face with closed, curved eyes and a wide-open grin, radiating pure happiness and joy. |
 | ![Laughing Squint](assets/Higgsfieldface-03.png) | **Higgsfieldface-03**: A cheerful laughing face with squinted eyes, ideal for conveying genuine happiness and laughter. |
 | ![Happy Open Eyes](assets/Higgsfieldface-04.png) | **Higgsfieldface-04**: A happy, surprised face with large open eyes and a wide grin, suitable for energetic and enthusiastic character moments. |
+| ![Playful Whistle](assets/Higgsfieldface-05.png) | **Higgsfieldface-05**: A playful face with wide-open eyes and puckered lips, perfect for conveying expressions like whistling, kissing, or curiosity. |
 
 ## Features
 
